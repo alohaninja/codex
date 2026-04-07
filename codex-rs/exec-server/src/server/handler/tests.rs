@@ -30,6 +30,7 @@ fn exec_params(process_id: &str) -> ExecParams {
         tty: false,
         arg0: None,
         sandbox: None,
+        managed_network: None,
     }
 }
 

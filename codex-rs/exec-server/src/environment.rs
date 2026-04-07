@@ -203,6 +203,7 @@ mod tests {
                 tty: false,
                 arg0: None,
                 sandbox: None,
+                managed_network: None,
             })
             .await
             .expect("start process");

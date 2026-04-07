@@ -13,8 +13,6 @@ mod remote_process;
 mod rpc;
 mod server;
 
-use codex_arg0::Arg0DispatchPaths;
-
 pub use client::ExecServerClient;
 pub use client::ExecServerError;
 pub use client_api::ExecServerClientConnectOptions;
@@ -56,6 +54,7 @@ pub use protocol::ExecParams;
 pub use protocol::ExecResponse;
 pub use protocol::InitializeParams;
 pub use protocol::InitializeResponse;
+pub use protocol::ManagedNetworkConfig;
 pub use protocol::ReadParams;
 pub use protocol::ReadResponse;
 pub use protocol::TerminateParams;
@@ -68,6 +67,6 @@ pub use server::ExecServerListenUrlParseError;
 pub use server::run_main;
 pub use server::run_main_with_listen_url;
 
-pub fn configure_arg0_paths(arg0_paths: Arg0DispatchPaths) {
-    local_process::configure_codex_linux_sandbox_exe(arg0_paths.codex_linux_sandbox_exe);
+pub fn configure_codex_linux_sandbox_exe(codex_linux_sandbox_exe: Option<std::path::PathBuf>) {
+    local_process::configure_codex_linux_sandbox_exe(codex_linux_sandbox_exe);
 }
