@@ -96,6 +96,9 @@ pub enum UriBasedFileOpener {
     #[serde(rename = "cursor")]
     Cursor,
 
+    #[serde(rename = "kiro")]
+    Kiro,
+
     /// Option to disable the URI-based file opener.
     #[serde(rename = "none")]
     None,
@@ -108,6 +111,7 @@ impl UriBasedFileOpener {
             UriBasedFileOpener::VsCodeInsiders => Some("vscode-insiders"),
             UriBasedFileOpener::Windsurf => Some("windsurf"),
             UriBasedFileOpener::Cursor => Some("cursor"),
+            UriBasedFileOpener::Kiro => Some("kiro"),
             UriBasedFileOpener::None => None,
         }
     }
